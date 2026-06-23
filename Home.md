@@ -1,6 +1,6 @@
 # Colorado Environmental Data Hub
 
-Colorado Environmental Data Hub is a documented, reproducible catalog of Colorado environmental data sources — and the foundation for a research corpus linking Colorado environmental journalists to the public data they cite. This page is the front door to the project's wiki, written so that someone with none of the project's context can understand what it is and where to go next; read this paragraph first, then follow the links below to whatever you need. The project is currently at maturity level **L1** (a documented repository), which tells you how much has been built so far: a curated 56-source catalog with a full data dictionary, plus a roadmap for the corpus pipeline, collaboration, and publication layers to come. Beyond the catalog, the first **data-liberation pipeline** — Colorado reservoir storage — is now built (see [Pipelines](Pipelines)).
+Colorado Environmental Data Hub is a documented, reproducible catalog of Colorado environmental data sources — and the foundation for a research corpus linking Colorado environmental journalists to the public data they cite. This page is the front door to the project's wiki, written so that someone with none of the project's context can understand what it is and where to go next; read this paragraph first, then follow the links below to whatever you need. The project is currently at maturity level **L1** (a documented repository), which tells you how much has been built so far: a curated 56-source catalog with a full data dictionary, plus a roadmap for the pipeline, collaboration, and publication layers to come.
 
 ## How we track work
 
@@ -11,7 +11,6 @@ We keep the project's plan in two always-current files in the repository rather 
 These links point to the documents most people need; start with the one that matches your question, and treat `README.md` as the canonical front door for the repository itself.
 
 - [README](https://github.com/CUPIDS-Lab/co-environmental-data) — what the project is, how to get started, and how it is laid out.
-- [Pipelines](Pipelines) — the data-liberation pipelines that turn agency APIs into tidy CSVs (reservoir storage is built; streamflow and snowpack are planned).
 - [Roadmap](https://github.com/CUPIDS-Lab/co-environmental-data/blob/main/ROADMAP.md) — the assignable checklist of this level's work and what is deferred.
 - [Next steps](https://github.com/CUPIDS-Lab/co-environmental-data/blob/main/NEXT-STEPS.md) — the plain-language handoff memo.
 - [Project management](https://github.com/CUPIDS-Lab/co-environmental-data/blob/main/PROJECT-MANAGEMENT.md) — how we track work, the label taxonomy, and how to keep the board in sync.
