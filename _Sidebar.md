@@ -1,12 +1,11 @@
-# Colorado Environmental Data Hub
+**Colorado Water Data Hub**
 
-This sidebar is a flat, text-labeled list of the wiki's main pages, kept simple on purpose so it stays readable with a screen reader and navigable by keyboard. Each entry is a plain text link with no nested menus or icon-only controls.
+This wiki mirrors the repository, which is the source of truth.
 
 - [Home](Home)
-- [How we track work](Home#how-we-track-work)
-- [Roadmap](https://github.com/CUPIDS-Lab/co-environmental-data/blob/main/docs/planning/ROADMAP.md)
-- [Next steps](https://github.com/CUPIDS-Lab/co-environmental-data/blob/main/docs/planning/NEXT-STEPS.md)
-- [Data dictionary](https://github.com/CUPIDS-Lab/co-environmental-data/blob/main/docs/reference/DATA-DICTIONARY.md)
-- [Project management](https://github.com/CUPIDS-Lab/co-environmental-data/blob/main/docs/planning/PROJECT-MANAGEMENT.md)
-- [Governance](https://github.com/CUPIDS-Lab/co-environmental-data/blob/main/docs/governance/GOVERNANCE.md)
-- [All docs/](https://github.com/CUPIDS-Lab/co-environmental-data/tree/main/docs)
+- [Pipelines](Pipelines)
+- [Repository README](https://github.com/CUPIDS-Lab/co-water-data#readme)
+- [Issues](https://github.com/CUPIDS-Lab/co-water-data/issues)
+- [Project board](https://github.com/orgs/CUPIDS-Lab/projects/1)
+- [Glossary](https://github.com/CUPIDS-Lab/co-water-data/blob/main/docs/reference/GLOSSARY.md)
+- [All docs](https://github.com/CUPIDS-Lab/co-water-data/tree/main/docs)
